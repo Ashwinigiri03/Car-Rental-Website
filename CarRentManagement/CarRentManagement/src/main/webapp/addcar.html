@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Add New Car</title>
+</head>
+<body>
+
+<h1>ADD NEW CAR</h1>
+
+<form action="addNewCar" method="post">
+
+    <label>Car Number:</label>
+    <input type="text" name="carno" required>
+    <br><br>
+
+    <label>Brand:</label>
+    <input type="text" name="brand" required>
+    <br><br>
+
+    <label>Owner Name:</label>
+    <input type="text" name="ownername" required>
+    <br><br>
+
+    <label>Owner Mobile Number:</label>
+    <input type="number" name="ownerno" required>
+    <br><br>
+
+    <label>Price Per Day:</label>
+    <input type="number" name="price" required>
+    <br><br>
+
+    <label>Number of Seats:</label>
+    <input type="number" name="seats" required>
+    <br><br>
+
+    <label>Fuel Type:</label>
+    <select name="fuel" required>
+        <option value="">Select Fuel Type</option>
+        <option value="Petrol">Petrol</option>
+        <option value="Diesel">Diesel</option>
+        <option value="CNG">CNG</option>
+        <option value="Electric">Electric</option>
+    </select>
+    <br><br>
+
+    <input type="submit" value="Add Car">
+    <input type="reset" value="Clear">
+
+</form>
+
+<br><br>
+
+<a href="admin.html">Back to Admin Page</a>
+
+</body>
+</html>
